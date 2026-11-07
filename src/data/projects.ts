@@ -127,6 +127,27 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "mapas-nova-petropolis",
+    title: "Mapas de Risco de Nova Petrópolis",
+    summary: "Mapas interativos feitos com imagens de satélite que mostram onde o terreno pode deslizar, como a cidade cresce e o que acontece com a mata.",
+    year: "2026",
+    areas: ["frontend", "web3d"],
+    stack: ["MapLibre GL", "JavaScript", "HTML/CSS", "Sentinel-2", "Landsat", "Google Earth Engine"],
+    badge: "Open source",
+    caseStudy: {
+      ideia:
+        "Em maio de 2024, as chuvas extremas no Rio Grande do Sul provocaram centenas de deslizamentos em Nova Petrópolis. Olhando as imagens de satélite, muitos deles aconteceram em lugares parecidos: encostas íngremes, terrenos côncavos que juntam água, beiras de estrada e áreas onde a mata tinha sido cortada. A ideia foi usar essas pistas, que já eram visíveis antes do desastre, para apontar quais outras encostas do município têm as mesmas características, e mostrar isso num site simples, que um morador, a Defesa Civil ou quem passa pelas rodovias consiga entender sem saber nada de geoprocessamento.",
+      comoFunciona:
+        "Primeiro, o município foi dividido numa grade de pontos de 30 m. Para cada ponto, juntei dados gratuitos de satélite: o relevo (inclinação, forma da encosta e por onde a água escorre), o que cobre o solo hoje e como a mata mudou desde os anos 1980. Depois, um modelo estatístico comparou os pontos que deslizaram em 2024 com os que não deslizaram e aprendeu quais combinações de características aparecem mais nos deslizamentos. Com isso, ele dá uma nota de atenção a cada encosta do município, e as notas mais altas viram as cores do mapa. Para saber se o modelo acerta de verdade, e não só decora, cada parte do município foi avaliada por um modelo que não tinha visto os deslizamentos daquela parte. A mesma lógica gera os outros três mapas: os trechos da BR-116 e da RS-235 mais sujeitos a queda de barreira, o crescimento da cidade desde 1985 com a tendência para os próximos 10 anos, e a mata e as plantações desde 2001. Tudo é publicado como um site estático em MapLibre GL, sem servidor: dá para trocar entre satélite e mapa, ver em 3D com o relevo, animar os anos e buscar uma localidade.",
+      resultado:
+        "As encostas marcadas ocupam 16% do município e reuniram 73% dos 335 deslizamentos de 2024 mapeados pelo Serviço Geológico do Brasil, testados em áreas que o modelo não tinha visto. Nas áreas de atenção muito alta houve 7 vezes mais deslizamentos que a média. A tendência de crescimento, testada no passado, acertou a região de 60% do que virou cidade de 2016 a 2021.",
+    },
+    links: [
+      { label: "Ver mapas", href: "https://zecazeco.github.io/mapas-nova-petropolis/" },
+      { label: "GitHub", href: "https://github.com/zecazeco/mapas-nova-petropolis" },
+    ],
+  },
+  {
     slug: "pinterest-cats-crochet-hats",
     title: "Cats in Crochet Hats — Pinterest UK",
     summary: "Filtro de AR para Instagram e TikTok que coloca gatinhos com touquinhas de crochê na câmera, para uma campanha do Pinterest UK.",
