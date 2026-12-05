@@ -153,7 +153,7 @@ export const projects: Project[] = [
     summary: "App web que transforma o mapa de temperatura da NASA em música: você escolhe uma cidade e ouve o clima dela mudar de 1950 a 2023.",
     year: "2026",
     areas: ["frontend", "visuals"],
-    stack: ["JavaScript", "HTML/CSS", "Tone.js", "d3", "NASA POWER API"],
+    stack: ["JavaScript", "HTML/CSS", "Tone.js", "NASA POWER API"],
     badge: "NASA Space Apps 2026",
     caseStudy: {
       contexto:
