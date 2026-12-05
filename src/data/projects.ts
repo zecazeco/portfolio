@@ -150,7 +150,7 @@ export const projects: Project[] = [
   {
     slug: "earth-jukebox",
     title: "Earth Jukebox",
-    summary: "App web que transforma o mapa de temperatura da NASA em música: você escolhe uma cidade e ouve o clima dela mudar de 1950 a 2023.",
+    summary: "Escute as mudanças climáticas na sua cidade: app web que transforma o mapa de temperatura da NASA em música, de 1950 a 2023.",
     year: "2026",
     areas: ["frontend", "visuals"],
     stack: ["JavaScript", "HTML/CSS", "Tone.js", "NASA POWER API"],
