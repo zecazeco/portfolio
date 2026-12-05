@@ -148,6 +148,29 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "earth-jukebox",
+    title: "Earth Jukebox",
+    summary: "App web que transforma o mapa de temperatura da NASA em música: você escolhe uma cidade e ouve o clima dela mudar de 1950 a 2023.",
+    year: "2026",
+    areas: ["frontend", "visuals"],
+    stack: ["JavaScript", "HTML/CSS", "Tone.js", "d3", "NASA POWER API"],
+    badge: "NASA Space Apps 2026",
+    caseStudy: {
+      contexto:
+        "Projeto em equipe para o NASA Space Apps Challenge 2026, no desafio \"The Earth Information Jukebox\", que pedia para transformar dados da NASA sobre a Terra em som. O app foi pensado para pessoas cegas e com baixa visão, mas é aberto a todos: tudo o que o mapa e o gráfico mostram também pode ser ouvido.",
+      papel:
+        "Equipe de quatro pessoas. Além de conceber a ideia, fiquei com a programação e o mapeamento dos dados para o som.",
+      solucao:
+        "Um app web pensado primeiro para o celular. A pessoa escolhe uma cidade pelo GPS ou pelo nome e ouve os anos de 1950 a 2023 em cerca de 2 minutos e 40 segundos. O que toca é quanto cada ano foi mais quente ou mais frio que a média de 1951 a 1980 daquele mesmo lugar. O piano acompanha a temperatura. Um órgão grave e cordas vão se somando conforme o CO₂ aumenta, e uma kalimba toca a chuva. Anos recordes e secas ganham um card e um destaque no som.",
+      comoFunciona:
+        "O site traz uma imagem por ano do mapa de anomalias de temperatura da NASA (GISTEMP v4). No navegador, a latitude e a longitude da cidade viram um pixel do mapa. A cor desse ponto é comparada com a legenda do próprio mapa e vira um número, com precisão de cerca de 0,1 °C. Esses valores escolhem quais loops gravados tocam em cada ano. A chuva vem ao vivo da API NASA POWER, e o CO₂ vem da série histórica da NOAA. Na acessibilidade, tudo funciona pelo teclado e um leitor de tela anuncia a cidade, o ano e os eventos. Voltar no tempo funciona como rebobinar uma fita: a música toca ao contrário. O código foi desenvolvido com apoio de IA, e o conceito, o mapeamento musical e o design foram definidos pela equipe.",
+    },
+    links: [
+      { label: "Ouvir", href: "https://zecazeco.github.io/NASAspaceappschallenge/" },
+      { label: "GitHub", href: "https://github.com/zecazeco/NASAspaceappschallenge" },
+    ],
+  },
+  {
     slug: "pinterest-cats-crochet-hats",
     title: "Cats in Crochet Hats — Pinterest UK",
     summary: "Filtro de AR para Instagram e TikTok que coloca gatinhos com touquinhas de crochê na câmera, para uma campanha do Pinterest UK.",
